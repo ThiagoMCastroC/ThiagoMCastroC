@@ -1,6 +1,6 @@
 # Hi there, I'm Thiago 👋
 
-🎓 Computer Science student at UFPA — currently in the 7th semester.
+🎓 Computer Science student at UFPA — currently in the 8th semester.
 🎮 Aspiring Game Developer focused on gameplay systems, performance and large-scale game projects.
 💻 Programming mainly with C#, C++, and Python.
 🧠 Interested in algorithms, mathematics, logic, graphics programming and software engineering.
